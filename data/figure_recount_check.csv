@@ -1,0 +1,71 @@
+figure_id,plotted_item,source_file,source_column,source_filter,plotted_value,recomputed_value,diff,pass
+Fig1,caranet_dice_delta,formal_v1_recount.csv,paired_delta_mean,model==caranet & metric==dice,-0.49,-0.49,0.00e+00,PASS
+Fig1,meganet_dice_delta,formal_v1_recount.csv,paired_delta_mean,model==meganet & metric==dice,-0.2379,-0.2379,0.00e+00,PASS
+Fig1,hsnet_dice_delta,formal_v1_recount.csv,paired_delta_mean,model==hsnet & metric==dice,-0.0629,-0.0629,0.00e+00,PASS
+Fig1,pranet_v2_dice_delta,formal_v1_recount.csv,paired_delta_mean,model==pranet_v2 & metric==dice,-0.0562,-0.0562,0.00e+00,PASS
+Fig1,polyp_pvt_dice_delta,formal_v1_recount.csv,paired_delta_mean,model==polyp_pvt & metric==dice,-0.0533,-0.0533,0.00e+00,PASS
+Fig1,ctnet_dice_delta,formal_v1_recount.csv,paired_delta_mean,model==ctnet & metric==dice,-0.0385,-0.0385,0.00e+00,PASS
+Fig1,pranet_dice_delta,formal_v1_recount.csv,paired_delta_mean,model==pranet & metric==dice,-0.0239,-0.0239,0.00e+00,PASS
+Fig1,aemmamba_official_dice_delta,formal_v1_recount.csv,paired_delta_mean,model==aemmamba_official & metric==dice,0.0057,0.0057,0.00e+00,PASS
+Fig1,aemmamba_official_ece_pixel_delta,formal_v1_recount.csv,paired_delta_mean,model==aemmamba_official & metric==ece_pixel,0.0063,0.0063,0.00e+00,PASS
+Fig1,ctnet_ece_pixel_delta,formal_v1_recount.csv,paired_delta_mean,model==ctnet & metric==ece_pixel,0.0178,0.0178,0.00e+00,PASS
+Fig1,pranet_v2_ece_pixel_delta,formal_v1_recount.csv,paired_delta_mean,model==pranet_v2 & metric==ece_pixel,0.0198,0.0198,0.00e+00,PASS
+Fig1,polyp_pvt_ece_pixel_delta,formal_v1_recount.csv,paired_delta_mean,model==polyp_pvt & metric==ece_pixel,0.0259,0.0259,0.00e+00,PASS
+Fig1,hsnet_ece_pixel_delta,formal_v1_recount.csv,paired_delta_mean,model==hsnet & metric==ece_pixel,0.0296,0.0296,0.00e+00,PASS
+Fig1,pranet_ece_pixel_delta,formal_v1_recount.csv,paired_delta_mean,model==pranet & metric==ece_pixel,0.0305,0.0305,0.00e+00,PASS
+Fig1,meganet_ece_pixel_delta,formal_v1_recount.csv,paired_delta_mean,model==meganet & metric==ece_pixel,0.0666,0.0666,0.00e+00,PASS
+Fig1,caranet_ece_pixel_delta,formal_v1_recount.csv,paired_delta_mean,model==caranet & metric==ece_pixel,0.1083,0.1083,0.00e+00,PASS
+Fig2,aemmamba_official_aurc_entropy,derived(compute_aurc),-,model==aemmamba_official & dataset==PICCOLO-NBI,0.217547,0.217547,1.10e-07,PASS
+Fig2,aemmamba_official_risk_at_full_cov,per_sample_extended_8models.csv,dice,model==aemmamba_official & dataset==PICCOLO-NBI,0.201218,0.201218,4.91e-07,PASS
+Fig2,caranet_aurc_entropy,derived(compute_aurc),-,model==caranet & dataset==PICCOLO-NBI,0.943853,0.943853,5.78e-08,PASS
+Fig2,caranet_risk_at_full_cov,per_sample_extended_8models.csv,dice,model==caranet & dataset==PICCOLO-NBI,0.757085,0.757085,1.35e-08,PASS
+Fig2,ctnet_aurc_entropy,derived(compute_aurc),-,model==ctnet & dataset==PICCOLO-NBI,0.165234,0.165234,3.41e-07,PASS
+Fig2,ctnet_risk_at_full_cov,per_sample_extended_8models.csv,dice,model==ctnet & dataset==PICCOLO-NBI,0.196269,0.196269,4.78e-07,PASS
+Fig2,hsnet_aurc_entropy,derived(compute_aurc),-,model==hsnet & dataset==PICCOLO-NBI,0.263731,0.263731,4.66e-07,PASS
+Fig2,hsnet_risk_at_full_cov,per_sample_extended_8models.csv,dice,model==hsnet & dataset==PICCOLO-NBI,0.215242,0.215242,1.61e-07,PASS
+Fig2,meganet_aurc_entropy,derived(compute_aurc),-,model==meganet & dataset==PICCOLO-NBI,0.700539,0.700539,2.50e-07,PASS
+Fig2,meganet_risk_at_full_cov,per_sample_extended_8models.csv,dice,model==meganet & dataset==PICCOLO-NBI,0.446721,0.446721,1.91e-07,PASS
+Fig2,polyp_pvt_aurc_entropy,derived(compute_aurc),-,model==polyp_pvt & dataset==PICCOLO-NBI,0.228622,0.228622,3.45e-07,PASS
+Fig2,polyp_pvt_risk_at_full_cov,per_sample_extended_8models.csv,dice,model==polyp_pvt & dataset==PICCOLO-NBI,0.221214,0.221214,4.29e-07,PASS
+Fig2,pranet_aurc_entropy,derived(compute_aurc),-,model==pranet & dataset==PICCOLO-NBI,0.198362,0.198362,1.38e-07,PASS
+Fig2,pranet_risk_at_full_cov,per_sample_extended_8models.csv,dice,model==pranet & dataset==PICCOLO-NBI,0.244221,0.244221,1.66e-07,PASS
+Fig2,pranet_v2_aurc_entropy,derived(compute_aurc),-,model==pranet_v2 & dataset==PICCOLO-NBI,0.501505,0.501505,2.55e-07,PASS
+Fig2,pranet_v2_risk_at_full_cov,per_sample_extended_8models.csv,dice,model==pranet_v2 & dataset==PICCOLO-NBI,0.311003,0.311003,4.11e-07,PASS
+Fig3,ctnet_ece_pixel,per_sample_extended_8models.csv,ece_pixel,model==ctnet & dataset==PICCOLO-NBI (mean),0.046424,0.046424,2.86e-07,PASS
+Fig3,ctnet_ece_boundary,per_sample_extended_8models.csv,ece_boundary,model==ctnet & dataset==PICCOLO-NBI (mean),0.184323,0.184323,2.30e-07,PASS
+Fig3,pranet_ece_pixel,per_sample_extended_8models.csv,ece_pixel,model==pranet & dataset==PICCOLO-NBI (mean),0.063241,0.063241,1.14e-07,PASS
+Fig3,pranet_ece_boundary,per_sample_extended_8models.csv,ece_boundary,model==pranet & dataset==PICCOLO-NBI (mean),0.211085,0.211085,3.85e-07,PASS
+Fig3,hsnet_ece_pixel,per_sample_extended_8models.csv,ece_pixel,model==hsnet & dataset==PICCOLO-NBI (mean),0.060164,0.060164,2.78e-07,PASS
+Fig3,hsnet_ece_boundary,per_sample_extended_8models.csv,ece_boundary,model==hsnet & dataset==PICCOLO-NBI (mean),0.217982,0.217982,8.57e-08,PASS
+Fig3,polyp_pvt_ece_pixel,per_sample_extended_8models.csv,ece_pixel,model==polyp_pvt & dataset==PICCOLO-NBI (mean),0.059225,0.059225,3.86e-07,PASS
+Fig3,polyp_pvt_ece_boundary,per_sample_extended_8models.csv,ece_boundary,model==polyp_pvt & dataset==PICCOLO-NBI (mean),0.218243,0.218243,3.21e-08,PASS
+Fig3,aemmamba_official_ece_pixel,per_sample_extended_8models.csv,ece_pixel,model==aemmamba_official & dataset==PICCOLO-NBI (mean),0.049349,0.049349,3.97e-07,PASS
+Fig3,aemmamba_official_ece_boundary,per_sample_extended_8models.csv,ece_boundary,model==aemmamba_official & dataset==PICCOLO-NBI (mean),0.222903,0.222903,2.00e-07,PASS
+Fig3,meganet_ece_pixel,per_sample_extended_8models.csv,ece_pixel,model==meganet & dataset==PICCOLO-NBI (mean),0.110103,0.110103,4.52e-07,PASS
+Fig3,meganet_ece_boundary,per_sample_extended_8models.csv,ece_boundary,model==meganet & dataset==PICCOLO-NBI (mean),0.291911,0.291911,3.71e-07,PASS
+Fig3,pranet_v2_ece_pixel,per_sample_extended_8models.csv,ece_pixel,model==pranet_v2 & dataset==PICCOLO-NBI (mean),0.057845,0.057845,1.08e-07,PASS
+Fig3,pranet_v2_ece_boundary,per_sample_extended_8models.csv,ece_boundary,model==pranet_v2 & dataset==PICCOLO-NBI (mean),0.265349,0.265349,1.71e-07,PASS
+Fig3,caranet_ece_pixel,per_sample_extended_8models.csv,ece_pixel,model==caranet & dataset==PICCOLO-NBI (mean),0.158425,0.158425,1.27e-07,PASS
+Fig3,caranet_ece_boundary,per_sample_extended_8models.csv,ece_boundary,model==caranet & dataset==PICCOLO-NBI (mean),0.401854,0.401854,4.48e-07,PASS
+Fig4,meganet_039_VP32_frame0425_dice,per_sample_extended_8models.csv,dice,model==meganet & sample_id==039_VP32_frame0425,0.158686,0.158686,2.06e-07,PASS
+Fig4,meganet_018_VP14_frame1318_dice,per_sample_extended_8models.csv,dice,model==meganet & sample_id==018_VP14_frame1318,0.162756,0.162756,3.09e-07,PASS
+Fig4,meganet_002_VP2_frame1192_dice,per_sample_extended_8models.csv,dice,model==meganet & sample_id==002_VP2_frame1192,0.300505,0.300505,3.70e-07,PASS
+Fig4,caranet_027_VP42_frame2430_dice,per_sample_extended_8models.csv,dice,model==caranet & sample_id==027_VP42_frame2430,0.162922,0.162922,1.99e-07,PASS
+Fig4,caranet_042_VP34_frame2440_dice,per_sample_extended_8models.csv,dice,model==caranet & sample_id==042_VP34_frame2440,0.176509,0.176509,4.70e-07,PASS
+Fig4,caranet_074_VP21_frame1112_dice,per_sample_extended_8models.csv,dice,model==caranet & sample_id==074_VP21_frame1112,0.210523,0.210523,2.42e-08,PASS
+Fig1-deep,aemmamba_official_dice_paired_delta_deep,per_sample_extended_8models.csv(63 lesion rebuild),dice,model==aemmamba_official,0.0057,0.005725,2.51e-05,PASS_DEEP
+Fig1-deep,caranet_dice_paired_delta_deep,per_sample_extended_8models.csv(63 lesion rebuild),dice,model==caranet,-0.49,-0.490022,2.17e-05,PASS_DEEP
+Fig1-deep,ctnet_dice_paired_delta_deep,per_sample_extended_8models.csv(63 lesion rebuild),dice,model==ctnet,-0.0385,-0.038458,4.19e-05,PASS_DEEP
+Fig1-deep,hsnet_dice_paired_delta_deep,per_sample_extended_8models.csv(63 lesion rebuild),dice,model==hsnet,-0.0629,-0.06291,9.63e-06,PASS_DEEP
+Fig1-deep,meganet_dice_paired_delta_deep,per_sample_extended_8models.csv(63 lesion rebuild),dice,model==meganet,-0.2379,-0.237892,7.89e-06,PASS_DEEP
+Fig1-deep,polyp_pvt_dice_paired_delta_deep,per_sample_extended_8models.csv(63 lesion rebuild),dice,model==polyp_pvt,-0.0533,-0.053342,4.21e-05,PASS_DEEP
+Fig1-deep,pranet_dice_paired_delta_deep,per_sample_extended_8models.csv(63 lesion rebuild),dice,model==pranet,-0.0239,-0.023922,2.20e-05,PASS_DEEP
+Fig1-deep,pranet_v2_dice_paired_delta_deep,per_sample_extended_8models.csv(63 lesion rebuild),dice,model==pranet_v2,-0.0562,-0.056162,3.79e-05,PASS_DEEP
+Fig1-deep,aemmamba_official_ece_pixel_paired_delta_deep,per_sample_extended_8models.csv(63 lesion rebuild),ece_pixel,model==aemmamba_official,0.0063,0.006341,4.08e-05,PASS_DEEP
+Fig1-deep,caranet_ece_pixel_paired_delta_deep,per_sample_extended_8models.csv(63 lesion rebuild),ece_pixel,model==caranet,0.1083,0.108299,1.04e-06,PASS_DEEP
+Fig1-deep,ctnet_ece_pixel_paired_delta_deep,per_sample_extended_8models.csv(63 lesion rebuild),ece_pixel,model==ctnet,0.0178,0.017786,1.42e-05,PASS_DEEP
+Fig1-deep,hsnet_ece_pixel_paired_delta_deep,per_sample_extended_8models.csv(63 lesion rebuild),ece_pixel,model==hsnet,0.0296,0.029581,1.94e-05,PASS_DEEP
+Fig1-deep,meganet_ece_pixel_paired_delta_deep,per_sample_extended_8models.csv(63 lesion rebuild),ece_pixel,model==meganet,0.0666,0.06664,4.01e-05,PASS_DEEP
+Fig1-deep,polyp_pvt_ece_pixel_paired_delta_deep,per_sample_extended_8models.csv(63 lesion rebuild),ece_pixel,model==polyp_pvt,0.0259,0.025932,3.21e-05,PASS_DEEP
+Fig1-deep,pranet_ece_pixel_paired_delta_deep,per_sample_extended_8models.csv(63 lesion rebuild),ece_pixel,model==pranet,0.0305,0.030542,4.24e-05,PASS_DEEP
+Fig1-deep,pranet_v2_ece_pixel_paired_delta_deep,per_sample_extended_8models.csv(63 lesion rebuild),ece_pixel,model==pranet_v2,0.0198,0.019803,3.01e-06,PASS_DEEP

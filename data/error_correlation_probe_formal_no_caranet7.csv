@@ -1,0 +1,2 @@
+stage,ensemble_variant,n_failed_lesion_wli,n_failed_lesion_nbi,n_shared_failed_lesion,mean_pdice_failed_wli,wli_ci_lo,wli_ci_hi,mean_pdice_failed_nbi,nbi_ci_lo,nbi_ci_hi,paired_delta_mean,delta_ci_lo,delta_ci_hi,sig_error_sync
+formal,no_caranet7,45,27,20,0.3304055189127726,0.28381051932080725,0.3785227955842041,0.3309231624988826,0.2939467878015946,0.3742509783942033,0.014465898024307717,-0.04198457878302157,0.07318514457226036,False

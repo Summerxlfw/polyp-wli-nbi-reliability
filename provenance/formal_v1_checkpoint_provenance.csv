@@ -1,0 +1,9 @@
+model,ckpt_path,exists,sha256_16,size_MB,source,family,note
+pranet,/home/xiat/checkpoints/polyp_seg_repro/pranet/PraNet-19.pth,True,1e178247113e4b87,130.6,official,CNN(res2net-50),PraNet-19 MICAI20
+polyp_pvt,/home/xiat/checkpoints/polyp_seg_repro/polyp_pvt/97.pth,True,aef5ac34f7795b85,100.6,official,Transformer(PVT),Polyp-PVT AIR23
+meganet,/home/xiat/checkpoints/polyp_seg_repro/meganet/MEGANet-Res2Net.pth,True,c5876d1aacfcae8b,177.3,official,CNN(res2net-50),MEGANet WACV24
+pranet_v2,/home/xiat/checkpoints/polyp_seg_repro/pranet_v2/PraNet-V2-RES.pth,True,e7e9c7921ba70cb7,130.7,official,CNN(res2net),PraNet-V2 official res2net [补跑候选]
+hsnet,/home/xiat/checkpoints/polyp_seg_repro/train/hsnet/b4_hsnet_formal/best.pth,True,61db96794f904f2c,119.6,our-reimpl,Transformer(PVTv2-B2),HSNet CIBM22 self-trained
+ctnet,/home/xiat/checkpoints/polyp_seg_repro/train/ctnet/b3_ctnet_formal_20260623_133732/b3_ctnet_formal_20260623_133732_best.pth,True,822dd7ea433ec26f,177.4,our-reimpl,Transformer,CTNet TCYB24 repro-from-code
+caranet,/home/xiat/checkpoints/polyp_seg_repro/train/caranet/b4_caranet_formal/best.pth,True,6e42a167443e9b5c,187.5,our-reimpl,CNN(Res2Net-101),CaraNet JMI23 self-trained
+aemmamba_official,/home/xiat/checkpoints/polyp_seg_repro/train/aemmamba_official/b3_aemmamba_official_formal_20260623_143951/best.pth,True,f3d3c57293bb04fb,478.6,our-reimpl,Mamba(VMamba-T),eMMamba JBHI26 faithful

@@ -1,0 +1,27 @@
+{
+  "metadata": {
+    "title": "Reproducibility archive: Paired-Lesion WLI-to-NBI Reliability Assessment of WLI-Trained Polyp Segmentation Models",
+    "upload_type": "dataset",
+    "description": "Derived result CSVs and figure/analysis code for a paired-lesion WLI-to-NBI reliability assessment of eight WLI-trained polyp segmentation checkpoints on the public PICCOLO dataset. Includes paired-lesion Dice/ECE deltas, single-model entropy risk-coverage/AURC, ensemble-disagreement (pairwise-Dice) failure detection with and without CaraNet, an MC-Dropout uncertainty-source control, probability-map attribution anatomy, boundary-band vs pixel calibration, a bounded color-transform probe, and a modality-tag threshold sensitivity analysis, plus the full upstream evaluation/analysis pipeline (25 Python scripts across two repositories) that produced these CSVs and re-renders the figures. Source PICCOLO imagery is NOT redistributed; four inspection-only scripts depend on a private server-side evaluation harness and model adapters that are not included, and full per-frame probability maps are archived separately.",
+    "creators": [
+      {"name": "Xia, Tian", "affiliation": "Shanghai University of Medicine & Health Sciences"},
+      {"name": "Sun, Liping", "affiliation": "Shanghai University of Medicine & Health Sciences"}
+    ],
+    "keywords": [
+      "polyp segmentation",
+      "narrow-band imaging",
+      "modality shift",
+      "reliability assessment",
+      "failure detection",
+      "ensemble disagreement",
+      "selective prediction",
+      "calibration"
+    ],
+    "license": "cc-by-4.0",
+    "access_right": "open",
+    "related_identifiers": [
+      {"relation": "references", "identifier": "10.3390/app10238501", "scheme": "doi", "resource_type": "publication-article"}
+    ],
+    "notes": "Derived data under CC BY 4.0; code under MIT (see README.md and LICENSE). PICCOLO source data governed by its own original license and not included. Placeholder record: insert the paper DOI as an isVersionOf/isSupplementTo relation once the article is accepted."
+  }
+}

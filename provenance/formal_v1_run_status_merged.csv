@@ -1,0 +1,41 @@
+kind,name,dataset,status
+dataset,ColonDB,,OK n=380 modality=WLI
+dataset,CVC-300,,OK n=60 modality=WLI
+dataset,PICCOLO-WLI,,OK n=2242 modality=WLI
+dataset,PICCOLO-NBI,,OK n=1190 modality=NBI
+dataset,PolypDB-NBI,,OK n=146 modality=NBI
+model,pranet,ColonDB,OK n=380 dice=0.7088 ece=0.0331
+model,pranet,CVC-300,OK n=60 dice=0.8767 ece=0.0088
+model,pranet,PICCOLO-WLI,OK n=2242 dice=0.7793 ece=0.0390
+model,pranet,PICCOLO-NBI,OK n=1190 dice=0.7558 ece=0.0632
+model,pranet,PolypDB-NBI,OK n=146 dice=0.6772 ece=0.0612
+model,polyp_pvt,ColonDB,OK n=380 dice=0.8114 ece=0.0301
+model,polyp_pvt,CVC-300,OK n=60 dice=0.9041 ece=0.0061
+model,polyp_pvt,PICCOLO-WLI,OK n=2242 dice=0.8137 ece=0.0494
+model,polyp_pvt,PICCOLO-NBI,OK n=1190 dice=0.7788 ece=0.0592
+model,polyp_pvt,PolypDB-NBI,OK n=146 dice=0.7637 ece=0.0386
+model,meganet,ColonDB,OK n=380 dice=0.7761 ece=0.0368
+model,meganet,CVC-300,OK n=60 dice=0.9009 ece=0.0059
+model,meganet,PICCOLO-WLI,OK n=2242 dice=0.8009 ece=0.0403
+model,meganet,PICCOLO-NBI,OK n=1190 dice=0.5533 ece=0.1101
+model,meganet,PolypDB-NBI,OK n=146 dice=0.5630 ece=0.0579
+model,ctnet,ColonDB,OK n=380 dice=0.8165 ece=0.0282
+model,ctnet,CVC-300,OK n=60 dice=0.8886 ece=0.0085
+model,ctnet,PICCOLO-WLI,OK n=2242 dice=0.8247 ece=0.0448
+model,ctnet,PICCOLO-NBI,OK n=1190 dice=0.8037 ece=0.0464
+model,ctnet,PolypDB-NBI,OK n=146 dice=0.8021 ece=0.0330
+model,caranet,ColonDB,OK n=380 dice=0.7023 ece=0.0371
+model,caranet,CVC-300,OK n=60 dice=0.8821 ece=0.0063
+model,caranet,PICCOLO-WLI,OK n=2242 dice=0.7512 ece=0.0443
+model,caranet,PICCOLO-NBI,OK n=1190 dice=0.2429 ece=0.1584
+model,caranet,PolypDB-NBI,OK n=146 dice=0.2132 ece=0.0832
+model,aemmamba_official,ColonDB,OK n=380 dice=0.8028 ece=0.0303
+model,aemmamba_official,CVC-300,OK n=60 dice=0.9052 ece=0.0058
+model,aemmamba_official,PICCOLO-WLI,OK n=2242 dice=0.7663 ece=0.0631
+model,aemmamba_official,PICCOLO-NBI,OK n=1190 dice=0.7988 ece=0.0493
+model,aemmamba_official,PolypDB-NBI,OK n=146 dice=0.7599 ece=0.0421
+model,hsnet,ColonDB,OK n=380 dice=0.7634 ece=0.0434
+model,hsnet,CVC-300,OK n=60 dice=0.8924 ece=0.0070
+model,hsnet,PICCOLO-WLI,OK n=2242 dice=0.8305 ece=0.0420
+model,hsnet,PICCOLO-NBI,OK n=1190 dice=0.7848 ece=0.0602
+model,hsnet,PolypDB-NBI,OK n=146 dice=0.7783 ece=0.0329
